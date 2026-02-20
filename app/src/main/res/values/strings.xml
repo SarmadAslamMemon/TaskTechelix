@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">TaskTec</string>
+
+    <!-- UI Strings -->
+    <string name="instructor_mode">Instructor mode</string>
+    <string name="all_rosters">All Rosters</string>
+    <string name="search_hint">Enter name, ID</string>
+    <string name="enabled">Enabled</string>
+    <string name="disabled">Disabled</string>
+
+    <!-- Content Descriptions (Accessibility / TalkBack) -->
+    <string name="cd_search">Search contacts</string>
+    <string name="cd_all_rosters_button">Filter: All Rosters</string>
+    <string name="cd_settings_button">Open settings</string>
+    <string name="cd_contact_image">Contact profile picture</string>
+    <string name="cd_status_icon">Attendance status</string>
+    <string name="cd_instructor_switch">Toggle instructor mode</string>
+
+    <!-- Tools-only placeholders (never shipped, safe to keep) -->
+    <string name="placeholder_class_name">Traditional Karate</string>
+    <string name="placeholder_time">5:30 PM - 6:30 PM</string>
+</resources>

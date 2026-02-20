@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Phone: single column -->
+    <integer name="roster_span_count">1</integer>
+    <!-- How many contact chips the inner RV prefetches off-thread -->
+    <integer name="contact_prefetch_count">5</integer>
+</resources>

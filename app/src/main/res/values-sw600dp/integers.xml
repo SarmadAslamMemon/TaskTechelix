@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Small tablet (7"): 2-column grid -->
+    <integer name="roster_span_count">2</integer>
+    <integer name="contact_prefetch_count">6</integer>
+</resources>

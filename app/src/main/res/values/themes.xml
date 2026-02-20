@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TaskTec" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/header_red</item>
+        <item name="colorPrimaryVariant">@color/header_red</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+    </style>
+
+    <style name="Theme.TaskTec" parent="Base.Theme.TaskTec" />
+
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

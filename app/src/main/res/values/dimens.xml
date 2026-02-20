@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Header -->
+    <dimen name="header_padding_horizontal">16dp</dimen>
+    <dimen name="header_padding_bottom">16dp</dimen>
+    <dimen name="search_bar_height">48dp</dimen>
+    <dimen name="search_bar_text_size">14sp</dimen>
+    <dimen name="search_bar_margin_top">16dp</dimen>
+    <dimen name="settings_button_size">48dp</dimen>
+
+    <!-- Roster card -->
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_corner_radius">8dp</dimen>
+    <dimen name="card_header_padding">8dp</dimen>
+    <dimen name="card_title_text_size">13sp</dimen>
+
+    <!-- Contact chip -->
+    <dimen name="contact_chip_width">76dp</dimen>
+    <dimen name="contact_avatar_size">60dp</dimen>
+    <dimen name="contact_name_text_size">12sp</dimen>
+
+    <!-- Instructor row -->
+    <dimen name="instructor_text_size">14sp</dimen>
+</resources>
